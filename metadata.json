@@ -1,0 +1,6 @@
+{
+  "name": "砂捞越杂货店",
+  "description": "砂捞越杂货店，主营 Maggi Kari 咖喱快熟面与 Sunlight Lime 800ml 青柠洗洁精，价格与配送范围请咨询 WhatsApp 0103798440。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
